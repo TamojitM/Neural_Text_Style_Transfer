@@ -21,7 +21,7 @@ dataset = pd.read_csv(r"C:\project\DL project\Dataset_Creator\bangla_corpus\sent
 tokens=vocab_creator.tokenize(dataset['text'])
 vocab=vocab_creator.vocab_creator(dataset['text'])
 
-torch.save(vocab,"vocab.pth")  # Saves this vocab so that we can use it later during inference (Done so that any issues with vocab mismatch can be prevented)
+torch.save(vocab,"vocab.pth")  # Saves this vocab so that we can use it later during  (Done so that any issues with vocab mismatch can be prevented)
 
 enc_tokens=input_creator.final_input(tokens).long()                      #embed wotks best with long
 enc_author_tokens=input_creator.final_author_input(dataset["author"]).long()     
